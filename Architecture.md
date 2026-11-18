@@ -41,3 +41,10 @@ For Stage 2, **prompt tokens are masked** from the causal-LM labels, and only th
 - [train_utils.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/train_utils.py) — model creation, initialization, optimization and checkpoint utilities.
 
 See [Model Configuration](Model-Configuration) for reproducible parameter selection.
+
+<!-- BEGIN MIXTRAL MERMAID WIKI LINKS -->
+## Detailed Mermaid diagrams
+
+- [High-Level Design (HLD)](High-Level-Design)
+- [Low-Level Design (LLD)](Low-Level-Design)
+<!-- END MIXTRAL MERMAID WIKI LINKS -->

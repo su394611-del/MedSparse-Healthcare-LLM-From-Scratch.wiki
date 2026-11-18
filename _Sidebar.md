@@ -18,3 +18,9 @@
 - [Testing and Reproducibility](Testing-and-Reproducibility)
 - [Troubleshooting](Troubleshooting)
 - [Long Context and Limitations](Long-Context-and-Limitations)
+
+<!-- BEGIN MIXTRAL MERMAID WIKI LINKS -->
+**Architecture diagrams**
+- [High-Level Design (HLD)](High-Level-Design)
+- [Low-Level Design (LLD)](Low-Level-Design)
+<!-- END MIXTRAL MERMAID WIKI LINKS -->

@@ -54,3 +54,10 @@ The repository contains **Mixtral-style architecture code**, not official Mixtra
 The documented example schedule is **5,000 optimizer steps of Stage 1 pretraining** followed by **2,000 optimizer steps of full-parameter medical SFT**. These are workflow parameters; completion and metrics should always be established from saved manifests/checkpoints and evaluation records.
 
 > **Medical safety:** A language-model training pipeline is not a diagnostic device. Cross-entropy, perplexity, and software tests do not demonstrate clinical validity. Do not use model output for clinical decisions without qualified human review and appropriate validation.
+
+<!-- BEGIN MIXTRAL MERMAID WIKI LINKS -->
+## Architecture diagrams
+
+- [High-Level Design (HLD)](High-Level-Design) — end-to-end healthcare pretraining and SFT workflow
+- [Low-Level Design (LLD)](Low-Level-Design) — native decoder, attention, MoE and optimizer
+<!-- END MIXTRAL MERMAID WIKI LINKS -->
