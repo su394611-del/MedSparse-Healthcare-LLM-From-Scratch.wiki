@@ -15,6 +15,8 @@ python -m scripts.train_healthcare_tokenizer `
 
 The tokenizer trainer uses **ByteLevel** pre-tokenization and a **BPE** model. Its trainer explicitly registers `<pad>`, `<unk>`, `<bos>`, and `<eos>` as special tokens.
 
+> **Fixed on 23 November 2026:** earlier versions of the script built this trainer but did not pass it to `train_from_iterator`, so `--vocab-size` and the special tokens were ignored. Retrain any tokenizer made with an older version before using it for a new run. Released tokenizers and checkpoints are unaffected.
+
 ## Inspect tokenizer and configuration together
 
 ```powershell
