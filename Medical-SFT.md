@@ -16,7 +16,7 @@ Medical examples use `Question` as prompt and `Response` as completion for the E
 python -m scripts.finetune_medical `
   --strategy single `
   --device cuda `
-  --config configs/healthcare_moe_reference.json `
+  --config configs/healthcare_moe_single.json `
   --tokenizer artifacts/healthcare_tokenizer.json `
   --pretrained checkpoints/healthcare_pretrained_5000/last.pt `
   --source hf `

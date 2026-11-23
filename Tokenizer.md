@@ -23,7 +23,7 @@ from tokenizers import Tokenizer
 from mixtral_lab.config import ModelConfig
 
 t = Tokenizer.from_file('artifacts/healthcare_tokenizer.json')
-c = ModelConfig.from_json('configs/healthcare_moe_reference.json')
+c = ModelConfig.from_json('configs/healthcare_moe_single.json')
 print('Tokenizer vocabulary:', t.get_vocab_size())
 print('Model vocabulary:', c.vocab_size)
 print('Special token IDs:', {x: t.token_to_id(x) for x in ['<pad>', '<unk>', '<bos>', '<eos>']})

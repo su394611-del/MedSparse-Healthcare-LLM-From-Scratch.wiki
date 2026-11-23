@@ -4,7 +4,7 @@ Model behavior is controlled by a JSON file parsed by [`ModelConfig`](https://gi
 
 ## Reproducible training profile
 
-The training configuration associated with the documented 38,779,008-parameter SFT run uses the following architecture values. A **neutral filename** for a reproducibility copy is `configs/healthcare_moe_reference.json`. Save this JSON into that file if you want to use the commands in this Wiki without renaming any existing repository files.
+The training configuration associated with the documented 38,779,008-parameter SFT run uses the following architecture values. These are exactly the values in the repository's [`configs/healthcare_moe_single.json`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/configs/healthcare_moe_single.json), which the commands in this Wiki use.
 
 ```json
 {
@@ -49,7 +49,7 @@ The repository also contains illustrative larger-scale presets such as [`healthc
 ## Verify the profile
 
 ```powershell
-python -c "from mixtral_lab.config import ModelConfig; print(ModelConfig.from_json('configs/healthcare_moe_reference.json'))"
+python -c "from mixtral_lab.config import ModelConfig; print(ModelConfig.from_json('configs/healthcare_moe_single.json'))"
 python -c "from tokenizers import Tokenizer; t=Tokenizer.from_file('artifacts/healthcare_tokenizer.json'); print(t.get_vocab_size())"
 ```
 

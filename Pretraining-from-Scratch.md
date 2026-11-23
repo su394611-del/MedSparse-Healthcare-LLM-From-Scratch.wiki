@@ -6,13 +6,13 @@ See [pretrain_healthcare.py](https://github.com/su394611-del/MedSparse-Healthcar
 
 ## Example: 5,000 optimizer steps
 
-The following PowerShell command uses the **neutral example model config** documented in [Model Configuration](Model-Configuration). Save that JSON to `configs/healthcare_moe_reference.json` first.
+The following PowerShell command uses the 38.8M-parameter model config documented in [Model Configuration](Model-Configuration), which ships as `configs/healthcare_moe_single.json`.
 
 ```powershell
 python -m scripts.pretrain_healthcare `
   --strategy single `
   --device cuda `
-  --config configs/healthcare_moe_reference.json `
+  --config configs/healthcare_moe_single.json `
   --tokenizer artifacts/healthcare_tokenizer.json `
   --source hf `
   --dataset common-pile/pubmed_filtered `

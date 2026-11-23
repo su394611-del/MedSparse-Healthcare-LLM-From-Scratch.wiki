@@ -29,7 +29,7 @@ python -c "import torch; p=torch.load('checkpoints/healthcare_medical_sft_2000/l
 python -m scripts.finetune_medical `
   --strategy single `
   --device cuda `
-  --config configs/healthcare_moe_reference.json `
+  --config configs/healthcare_moe_single.json `
   --tokenizer artifacts/healthcare_tokenizer.json `
   --resume checkpoints/healthcare_medical_sft_2000/last.pt `
   --source hf `
