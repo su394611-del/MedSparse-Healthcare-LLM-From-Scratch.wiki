@@ -2,7 +2,7 @@
 
 Stage 1 initializes a native Mixtral-style decoder LM with **random weights** and trains all model parameters on screened healthcare documents using next-token prediction plus an MoE auxiliary load-balancing term. It does not load pretrained language-model weights.
 
-See [pretrain_healthcare.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/scripts/pretrain_healthcare.py).
+See [pretrain_healthcare.py](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/scripts/pretrain_healthcare.py).
 
 ## Example: 5,000 optimizer steps
 

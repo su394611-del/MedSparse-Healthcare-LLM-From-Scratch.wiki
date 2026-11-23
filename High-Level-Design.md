@@ -60,4 +60,4 @@ flowchart TB
     class REVIEW caution
 ```
 
-[Interactive architecture site](https://su394611-del.github.io/Mixtral-Healthcare-LLM-From-Scratch/) · [Source repository](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch) · [Architecture](Architecture) · [Home](Home)
+[Interactive architecture site](https://su394611-del.github.io/MedSparse-Healthcare-LLM-From-Scratch/) · [Source repository](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch) · [Architecture](Architecture) · [Home](Home)

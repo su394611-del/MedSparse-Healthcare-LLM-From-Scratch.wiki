@@ -9,7 +9,7 @@ Training sources are intentionally separated by objective. **A source being avai
 | [`common-pile/pubmed_filtered`](https://huggingface.co/datasets/common-pile/pubmed_filtered) | `text`, `metadata.license` | Healthcare-oriented next-token pretraining |
 | [`slinusc/PubMedAbstractsSubset`](https://huggingface.co/datasets/slinusc/PubMedAbstractsSubset) | `title`, `abstract` | Alternative abstracts corpus; verify source rights |
 
-The [healthcare corpus loader](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/healthcare_corpus.py) permits these Hugging Face pretraining sources, applies a clinical keyword heuristic, checks selected license metadata, and assigns deterministic train/validation partitions by content hashes. These checks are *screening measures*, not conclusive legal or clinical auditing.
+The [healthcare corpus loader](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/healthcare_corpus.py) permits these Hugging Face pretraining sources, applies a clinical keyword heuristic, checks selected license metadata, and assigns deterministic train/validation partitions by content hashes. These checks are *screening measures*, not conclusive legal or clinical auditing.
 
 ## Stage 2 — Medical instruction SFT
 
@@ -18,7 +18,7 @@ The [healthcare corpus loader](https://github.com/su394611-del/Mixtral-Healthcar
 | [`FreedomIntelligence/medical-o1-reasoning-SFT`](https://huggingface.co/datasets/FreedomIntelligence/medical-o1-reasoning-SFT) (`en`) | `Question`, `Response`, `Complex_CoT` | Use `Question` and `Response` with `--schema question_response`; generated reasoning field is not included |
 | [`huzaifa525/Medical_Intelligence_Dataset_76k_2026_Edition`](https://huggingface.co/datasets/huzaifa525/Medical_Intelligence_Dataset_76k_2026_Edition) | `input`, `output` | Alternative SFT corpus with `--schema input_output` |
 
-The [medical SFT loader](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/medical_data.py) validates nonempty question/answer strings, builds completion-only labels and uses a stable hashed train/validation split.
+The [medical SFT loader](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/medical_data.py) validates nonempty question/answer strings, builds completion-only labels and uses a stable hashed train/validation split.
 
 ## Required governance checks
 

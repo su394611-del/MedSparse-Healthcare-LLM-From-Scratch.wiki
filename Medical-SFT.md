@@ -2,7 +2,7 @@
 
 Stage 2 starts from a **native Stage 1 checkpoint**, builds a **fresh AdamW optimizer** and trains **all parameters** using answer-only causal-LM labels. This is full-parameter SFT—not LoRA, QLoRA or a frozen base.
 
-See [finetune_medical.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/scripts/finetune_medical.py) and [medical_data.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/medical_data.py).
+See [finetune_medical.py](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/scripts/finetune_medical.py) and [medical_data.py](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/medical_data.py).
 
 ## Training objective and formatting
 

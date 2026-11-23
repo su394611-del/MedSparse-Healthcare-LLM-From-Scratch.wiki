@@ -1,6 +1,6 @@
 # Healthcare BPE Tokenizer
 
-The project trains a tokenizer using healthcare-domain text, independently of pretrained LM weights. Its training entrypoint is [train_healthcare_tokenizer.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/scripts/train_healthcare_tokenizer.py).
+The project trains a tokenizer using healthcare-domain text, independently of pretrained LM weights. Its training entrypoint is [train_healthcare_tokenizer.py](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/scripts/train_healthcare_tokenizer.py).
 
 ## Train from healthcare publications
 

@@ -1,6 +1,6 @@
 # Model Configuration and Parameter Profiles
 
-Model behavior is controlled by a JSON file parsed by [`ModelConfig`](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/config.py).
+Model behavior is controlled by a JSON file parsed by [`ModelConfig`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/config.py).
 
 ## Reproducible training profile
 
@@ -44,7 +44,7 @@ The training configuration associated with the documented 38,779,008-parameter S
 | `aux_loss_coef` | Routing load-balancing regularization coefficient |
 | `gradient_checkpointing` | Recompute selected activations during backward pass |
 
-The repository also contains illustrative larger-scale presets such as [`healthcare_moe_1b.json`](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/configs/healthcare_moe_1b.json) and [`healthcare_mixtral_8x7b.json`](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/configs/healthcare_mixtral_8x7b.json). They are **architecture descriptions, not evidence of trained model weights**.
+The repository also contains illustrative larger-scale presets such as [`healthcare_moe_1b.json`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/configs/healthcare_moe_1b.json) and [`healthcare_mixtral_8x7b.json`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/configs/healthcare_mixtral_8x7b.json). They are **architecture descriptions, not evidence of trained model weights**.
 
 ## Verify the profile
 

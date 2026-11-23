@@ -1,6 +1,6 @@
 # Testing and Reproducibility
 
-The repository includes unit/integration tests under [`tests/`](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/tree/main/tests), and an offline demonstration script intended to pretrain, fine-tune and compare weights using synthetic examples.
+The repository includes unit/integration tests under [`tests/`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/tree/main/tests), and an offline demonstration script intended to pretrain, fine-tune and compare weights using synthetic examples.
 
 ## Unit tests
 

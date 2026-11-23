@@ -1,12 +1,12 @@
 # Getting Started
 
-Follow the [repository README](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/README.md) for supported dependencies. This page uses **PowerShell** for illustration; equivalent shell commands work elsewhere.
+Follow the [repository README](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/README.md) for supported dependencies. This page uses **PowerShell** for illustration; equivalent shell commands work elsewhere.
 
 ## 1. Clone and install
 
 ```powershell
-git clone https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch.git
-Set-Location Mixtral-Healthcare-LLM-From-Scratch
+git clone https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch.git
+Set-Location MedSparse-Healthcare-LLM-From-Scratch
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip

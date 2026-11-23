@@ -1,8 +1,10 @@
-# Mixtral Healthcare LLM — Engineering Wiki
+# MedSparse Healthcare LLM — Engineering Wiki
+
+*MedSparse Healthcare was formerly published as Mixtral Healthcare; old links redirect.*
 
 **End-to-end implementation of a Mixtral-style sparse Mixture-of-Experts (MoE) causal language model built from random weights with PyTorch, healthcare-domain pretraining, full-parameter medical supervised fine-tuning (SFT), checkpointing and evaluation.**
 
-This Wiki documents the implementation in the [source repository](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch) and complements its [README](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/README.md).
+This Wiki documents the implementation in the [source repository](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch) and complements its [README](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/README.md).
 
 ## Pipeline
 

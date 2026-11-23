@@ -1,6 +1,6 @@
 # Checkpoints and Resume
 
-Checkpoint operations are implemented in [train_utils.py](https://github.com/su394611-del/Mixtral-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/train_utils.py).
+Checkpoint operations are implemented in [train_utils.py](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/mixtral_lab/train_utils.py).
 
 ## What gets saved
 
