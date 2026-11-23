@@ -21,4 +21,4 @@ The project is divided into model internals, training scripts, configuration, ar
 | [`tests/`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/tree/main/tests) | Automated code tests |
 | [`requirements.txt`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/requirements.txt) and [`pyproject.toml`](https://github.com/su394611-del/MedSparse-Healthcare-LLM-From-Scratch/blob/main/pyproject.toml) | Dependencies and package metadata |
 
-Generated checkpoints are intentionally distinct from source files. The project README is the entry point; this Wiki describes the workflow and its verifiable limitations in more depth.
+GitHub Pages publishes the root of `main`. The deployment diagram is in `diagrams/GitHub-Pages-Auto-Deployment.mmd`. The evaluation publisher refreshes both the project site and `eval/README.md`, and can optionally refresh the portfolio site. The project README is the entry point; this Wiki describes the workflow and its verifiable limitations in more depth.
