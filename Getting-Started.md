@@ -46,7 +46,7 @@ python -m scripts.two_stage_smoke --pretrain-steps 1 --sft-steps 1
 7. Continue from Stage 2 for **Stage 3: MIRIAD SFT**. The resume issue means unique row coverage is unverified. See the [technical report](https://su394611-del.github.io/research/medsparse-healthcare-2026/) for the run details.
 8. Evaluate, review provenance, and record limitations.
 
-See [Tokenizer](Tokenizer), [Pretraining from Scratch](Pretraining-from-Scratch), and [Medical SFT](Medical-SFT) for commands.
+See [Tokenizer](Tokenizer), [Pretraining from Scratch](Pretraining-from-Scratch), [Medical SFT](Medical-SFT) and [MIRIAD SFT](MIRIAD-SFT) for details. To try the models without installing anything, use the [in-browser demo](https://huggingface.co/spaces/sudhanshu42844/medsparse-healthcare-demo).
 
 ## 5. Inspect the released architecture
 
