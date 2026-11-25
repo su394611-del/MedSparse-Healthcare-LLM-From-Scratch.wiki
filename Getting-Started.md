@@ -27,7 +27,7 @@ python -m pytest -q
 
 ## 3. Run a released checkpoint or smoke-test the pipeline
 
-The released MedSparse model has 38,779,008 parameters. Download the [pretrained bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-pretrained-from-scratch) or the [medical SFT bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-medical-sft). Each contains `load_model.py`, `model.safetensors`, `config.json`, and `tokenizer.json`. Run the native loader from the downloaded bundle. Use the model card's `--sft` option for the medical SFT bundle.
+The released MedSparse model has 38,779,008 parameters. Download the [pretrained bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-pretrained-from-scratch), the [medical SFT bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-medical-sft), or the [MIRIAD SFT bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft). Each contains `load_model.py`, `model.safetensors`, `config.json`, and `tokenizer.json`. Run the native loader from the downloaded bundle. Follow the usage instructions on the selected model card.
 
 To exercise pretraining and full SFT on a CPU using the bundled synthetic data:
 
@@ -43,7 +43,8 @@ python -m scripts.two_stage_smoke --pretrain-steps 1 --sft-steps 1
 4. Run **Stage 1: pretraining from random weights**.
 5. Inspect the Stage 1 checkpoint and manifest.
 6. Run **Stage 2: full-parameter medical SFT** with the **same tokenizer and architecture**.
-7. Evaluate, review provenance, and record limitations.
+7. Continue from Stage 2 for **Stage 3: MIRIAD SFT**. The resume issue means unique row coverage is unverified. See the [technical report](https://su394611-del.github.io/research/medsparse-healthcare-2026/) for the run details.
+8. Evaluate, review provenance, and record limitations.
 
 See [Tokenizer](Tokenizer), [Pretraining from Scratch](Pretraining-from-Scratch), and [Medical SFT](Medical-SFT) for commands.
 
