@@ -25,7 +25,17 @@ python -m scripts.finetune_medical --help
 python -m pytest -q
 ```
 
-## 3. Understand the build order
+## 3. Run a released checkpoint or smoke-test the pipeline
+
+The released MedSparse model has 38,779,008 parameters. Download the [pretrained bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-pretrained-from-scratch) or the [medical SFT bundle](https://huggingface.co/sudhanshu42844/medsparse-healthcare-medical-sft). Each contains `load_model.py`, `model.safetensors`, `config.json`, and `tokenizer.json`. Run the native loader from the downloaded bundle. Use the model card's `--sft` option for the medical SFT bundle.
+
+To exercise pretraining and full SFT on a CPU using the bundled synthetic data:
+
+```powershell
+python -m scripts.two_stage_smoke --pretrain-steps 1 --sft-steps 1
+```
+
+## 4. Understand the build order
 
 1. Audit eligible healthcare corpus records.
 2. Train or load a healthcare-domain tokenizer, and validate its special-token IDs.
@@ -37,10 +47,10 @@ python -m pytest -q
 
 See [Tokenizer](Tokenizer), [Pretraining from Scratch](Pretraining-from-Scratch), and [Medical SFT](Medical-SFT) for commands.
 
-## 4. Verify configuration before a real run
+## 5. Inspect the released architecture
 
 ```powershell
-python -c "from mixtral_lab.config import ModelConfig; c=ModelConfig.from_json('configs/healthcare_moe_1b.json'); print(c)"
+python -m scripts.inspect_model --config configs/healthcare_moe_single.json
 ```
 
 The command above only inspects the example architecture. **Do not substitute a different configuration when loading a pretrained checkpoint.** Use the exact architecture and tokenizer associated with that checkpoint.
