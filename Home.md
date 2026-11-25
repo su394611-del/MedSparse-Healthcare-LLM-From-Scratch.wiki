@@ -28,7 +28,13 @@ Medical QA instructions  Validation / review
 Full-parameter completion-only SFT (new optimizer)
          │
          ▼
-Stage 2 checkpoint → evaluation → human-reviewed limitations
+Stage 2 checkpoint
+         │
+         ▼
+Full-parameter SFT using MIRIAD research Q&A
+         │
+         ▼
+Stage 3 checkpoint → held-out evaluation
 ```
 
 ## Start here
@@ -42,6 +48,7 @@ Stage 2 checkpoint → evaluation → human-reviewed limitations
 | Healthcare BPE and token compatibility | [Tokenizer](Tokenizer) |
 | Random-initialized Stage 1 | [Pretraining from Scratch](Pretraining-from-Scratch) |
 | Full-weight Stage 2 | [Medical SFT](Medical-SFT) |
+| Stage 3 release and coverage limitation | [MIRIAD SFT model card](https://huggingface.co/sudhanshu42844/medsparse-healthcare-miriad-sft) |
 | Saving, loading and continuation | [Checkpoints and Resume](Checkpoints-and-Resume) |
 | Quality measurement and safeguards | [Evaluation and Validation](Evaluation-and-Validation) |
 | Tests and repeatability | [Testing and Reproducibility](Testing-and-Reproducibility) |
