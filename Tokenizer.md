@@ -13,6 +13,8 @@ python -m scripts.train_healthcare_tokenizer `
   --output artifacts/healthcare_tokenizer.json
 ```
 
+`--vocab-size` is an upper bound: the trained vocabulary can come out smaller. The released 38.8M checkpoints use a **30,001-token** tokenizer, matching `vocab_size` in `configs/healthcare_moe_single.json`. Always set the model config's `vocab_size` to the size the script prints.
+
 The tokenizer trainer uses **ByteLevel** pre-tokenization and a **BPE** model. Its trainer explicitly registers `<pad>`, `<unk>`, `<bos>`, and `<eos>` as special tokens.
 
 > **Fixed on 23 November 2026:** earlier versions of the script built this trainer but did not pass it to `train_from_iterator`, so `--vocab-size` and the special tokens were ignored. Retrain any tokenizer made with an older version before using it for a new run. Released tokenizers and checkpoints are unaffected.
