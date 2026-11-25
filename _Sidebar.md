@@ -11,6 +11,7 @@
 - [Tokenizer](Tokenizer)
 - [Pretraining from Scratch](Pretraining-from-Scratch)
 - [Medical SFT](Medical-SFT)
+- [MIRIAD SFT](MIRIAD-SFT)
 
 **Operation and Quality**
 - [Checkpoints and Resume](Checkpoints-and-Resume)
